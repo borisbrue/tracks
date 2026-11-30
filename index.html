@@ -68,6 +68,10 @@ pre .c{color:var(--dim)}
 .hw.stack{grid-template-columns:minmax(0,1fr);margin-top:0}
 .hw .card h3{display:flex;align-items:center;gap:10px}
 .hw .dot{width:10px;height:10px;border-radius:3px;flex:none}
+.dl{display:inline-flex;align-items:center;gap:10px;margin:14px 0 4px;padding:12px 20px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}
+.dl:hover{background:#fff}
+.dl small{font-weight:400;color:#55534e}
+ol.steps{margin:12px 0 0;padding-left:20px;color:#cfccc6}ol.steps li{margin:4px 0;max-width:60ch}
 .status{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 footer{border-top:1px solid var(--ln);padding:32px 0 48px;color:var(--dim);font-size:14px}
 footer p{max-width:none}
@@ -84,14 +88,14 @@ nav a:first-child{padding-left:0}html{scroll-padding-top:104px}}
 
 <header class="top"><div class="wrap">
 <a class="logo" href="#">tracks<b>.</b></a>
-<nav aria-label="Sections"><a href="#session">Session</a><a href="#prepare">Prepare</a><a href="#tracks">Library</a><a href="#instruments">Instruments</a><a href="#effects">Effects</a><a href="#hardware">Controllers</a><a href="#partner">Partner</a><a href="#inside">Inside</a></nav>
+<nav aria-label="Sections"><a href="#session">Session</a><a href="#prepare">Prepare</a><a href="#tracks">Library</a><a href="#instruments">Instruments</a><a href="#effects">Effects</a><a href="#hardware">Controllers</a><a href="#partner">Partner</a><a href="#inside">Inside</a><a href="#status">Download</a></nav>
 </div></header>
 
 <main>
 <div class="wrap hero">
 <h1>A live instrument for electronic music<b>.</b></h1>
 <p class="lede">tracks. plays whole tracks, loops, a drum rack and a synth on one clock, and you play it from whatever hardware is on your table: a pad grid for the clips, a fader box as the mixer, a keyboard for the synth. It is made for DJs and live acts who play out, in every kind of electronic music.</p>
-<div class="pills"><span class="pill on">in development</span><span class="pill">macOS · Linux</span><span class="pill">iPad Pro in preparation</span><span class="pill">any MIDI controller</span><span class="pill">MIDI clock</span></div>
+<div class="pills"><a class="pill on" href="#status" style="text-decoration:none">Mac preview</a><span class="pill">macOS · Linux</span><span class="pill">iPad Pro in preparation</span><span class="pill">any MIDI controller</span><span class="pill">MIDI clock</span></div>
 <figure style="margin:0"><div class="shot"><video src="video/session.mp4" poster="video/session.jpg" width="1512" height="982" autoplay muted loop playsinline preload="metadata" aria-label="The session screen of tracks.: clips start on the next bar while two channels keep playing."></video></div>
 <figcaption class="cap">The session: clips start on the next bar, two channels keep playing. Same grid as on a pad controller.</figcaption></figure>
 </div>
@@ -276,14 +280,22 @@ fxhold 2 echo off</pre>
 <section id="status"><div class="wrap">
 <div class="status">
 <div>
-<h2 style="margin-bottom:10px">Not released yet</h2>
-<p>tracks. is in active development. There is no download or public build yet. The iPad version is prepared but not shipped.</p>
+<h2 style="margin-bottom:10px">Try the Mac preview</h2>
+<p>An early version for the Mac, to play with and to tell us what you think. The iPad version is prepared but not shipped yet.</p>
+<a class="dl" href="https://github.com/borisbrue/tracks/releases/download/app-v0.7.0/tracks-0.7.0-macos-arm64.dmg">Download for Mac <small>0.7.0 · 129&nbsp;MB</small></a>
+<p class="dim" style="margin-top:6px">Apple silicon (M1 or later), macOS 14 or newer · <a href="https://github.com/borisbrue/tracks/releases/tag/app-v0.7.0">release notes</a></p>
 </div>
 <div>
-<ul class="facts" style="margin-top:6px">
-<li>Runs on macOS and Linux; target is the M1 iPad Pro.</li>
-<li>License to be decided.</li>
-<li>Controllers: any MIDI controller through mappings; the Push&nbsp;1 also has its own mode.</li>
+<h3 style="margin:0 0 4px">First start</h3>
+<p class="dim" style="margin:0">tracks. is not signed by Apple yet, so macOS blocks it once:</p>
+<ol class="steps">
+<li>Drag tracks into Applications and open it. macOS says it cannot check it: click Done.</li>
+<li>Open System Settings, Privacy &amp; Security, scroll to “tracks was blocked” and click Open Anyway.</li>
+<li>Confirm once more. From then on it opens like any other app.</li>
+</ol>
+<ul class="facts">
+<li>Not in this preview: tempo sync with other apps (Ableton Link) and VST3 instruments. Audio Units work.</li>
+<li>Your music and sessions stay on your Mac; tracks. sends nothing anywhere.</li>
 </ul>
 </div>
 </div>
