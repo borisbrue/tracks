@@ -68,7 +68,7 @@ pre .c{color:var(--dim)}
 .hw.stack{grid-template-columns:minmax(0,1fr);margin-top:0}
 .hw .card h3{display:flex;align-items:center;gap:10px}
 .hw .dot{width:10px;height:10px;border-radius:3px;flex:none}
-.dl{display:inline-flex;align-items:center;gap:10px;margin:14px 0 4px;padding:12px 20px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}
+.dl{display:inline-flex;align-items:center;gap:10px;margin:14px 8px 4px 0;padding:12px 20px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}
 .dl:hover{background:#fff}
 .dl small{font-weight:400;color:#55534e}
 ol.steps{margin:12px 0 0;padding-left:20px;color:#cfccc6}ol.steps li{margin:4px 0;max-width:60ch}
@@ -95,7 +95,7 @@ nav a:first-child{padding-left:0}html{scroll-padding-top:104px}}
 <div class="wrap hero">
 <h1>A live instrument for electronic music<b>.</b></h1>
 <p class="lede">tracks. plays whole tracks, loops, a drum rack and a synth on one clock, and you play it from whatever hardware is on your table: a pad grid for the clips, a fader box as the mixer, a keyboard for the synth. It is made for DJs and live acts who play out, in every kind of electronic music.</p>
-<div class="pills"><a class="pill on" href="#status" style="text-decoration:none">Mac preview</a><span class="pill">macOS · Linux</span><span class="pill">iPad Pro in preparation</span><span class="pill">any MIDI controller</span><span class="pill">MIDI clock</span></div>
+<div class="pills"><a class="pill on" href="#status" style="text-decoration:none">Mac &amp; Windows preview</a><span class="pill">macOS · Windows · Linux</span><span class="pill">iPad Pro in preparation</span><span class="pill">any MIDI controller</span><span class="pill">MIDI clock</span></div>
 <figure style="margin:0"><div class="shot"><video src="video/session.mp4" poster="video/session.jpg" width="1512" height="982" autoplay muted loop playsinline preload="metadata" aria-label="The session screen of tracks.: clips start on the next bar while two channels keep playing."></video></div>
 <figcaption class="cap">The session: clips start on the next bar, two channels keep playing. Same grid as on a pad controller.</figcaption></figure>
 </div>
@@ -283,10 +283,11 @@ fxhold 2 echo off</pre>
 <section id="status"><div class="wrap">
 <div class="status">
 <div>
-<h2 style="margin-bottom:10px">Try the Mac preview</h2>
-<p>An early version for the Mac, to play with and to tell us what you think. The iPad version is prepared but not shipped yet.</p>
+<h2 style="margin-bottom:10px">Try the preview</h2>
+<p>An early version for the Mac and for Windows, to play with and to tell us what you think. The iPad version is prepared but not shipped yet.</p>
 <a class="dl" href="https://github.com/borisbrue/tracks/releases/download/app-v0.7.2/tracks-0.7.2-macos-arm64.dmg">Download for Mac <small>0.7.2 · 128&nbsp;MB</small></a>
-<p class="dim" style="margin-top:6px">Apple silicon (M1 or later), macOS 14 or newer · <a href="https://github.com/borisbrue/tracks/releases/tag/app-v0.7.2">release notes</a></p>
+<a class="dl" href="https://github.com/borisbrue/tracks/releases/download/app-v0.7.2/tracks-0.7.2-windows-x64.zip">Download for Windows <small>0.7.2 · 6&nbsp;MB</small></a>
+<p class="dim" style="margin-top:6px">Apple silicon (M1 or later), macOS 14 or newer · Windows 10 or 11, 64-bit · <a href="https://github.com/borisbrue/tracks/releases/tag/app-v0.7.2">release notes</a></p>
 </div>
 <div>
 <h3 style="margin:0 0 4px">First start</h3>
@@ -296,9 +297,11 @@ fxhold 2 echo off</pre>
 <li>Open System Settings, Privacy &amp; Security, scroll to “tracks was blocked” and click Open Anyway.</li>
 <li>Confirm once more. From then on it opens like any other app.</li>
 </ol>
+<p class="dim" style="margin:0 0 10px">On Windows: unzip it and start tracks.exe. Windows warns once that it does not know the app: click More info, then Run anyway.</p>
 <ul class="facts">
-<li>Not in this preview: tempo sync with other apps (Ableton Link) and VST3 instruments. Audio Units work.</li>
-<li>Your music and sessions stay on your Mac; tracks. sends nothing anywhere.</li>
+<li>Not in this preview: tempo sync with other apps (Ableton Link) and VST3 instruments. Audio Units work on the Mac.</li>
+<li>The Windows version is brand new: separating stems comes later, AAC files (.m4a) cannot be read yet.</li>
+<li>Your music and sessions stay on your computer; tracks. sends nothing anywhere.</li>
 </ul>
 </div>
 </div>
